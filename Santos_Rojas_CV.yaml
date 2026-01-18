@@ -1,0 +1,370 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+cv:
+  name: Santos Herminio Rojas Gutiérrez
+  headline: Electronics Engineer | Full-Stack Developer | Automation & AI Solutions
+  email: santos.rojas.dev@gmail.com
+  phone: "+51 906 411 101"
+  social_networks:
+    - network: LinkedIn
+      username: santosrojas
+    - network: GitHub
+      username: santosrojas
+    - network: YouTube
+      username: "smartengineering2707"
+
+  sections:
+    Professional Profile:
+      - Electronics Engineer with extensive experience in full-stack software development, combining strong technical expertise with a passion for programming, data science, and process automation. Proactive professional who continuously optimizes processes and leverages artificial intelligence to improve efficiency and deliver measurable business impact. Specialized in building innovative digital solutions that drive operational excellence and digital transformation.
+
+    experience:
+      - company: 'B. Braun Medical Perú'
+        position: Programming Analyst (Full-Stack Developer)
+        start_date: 2025-07
+        end_date: present
+        location: Lima, Peru
+        summary: Full-stack developer leading automation and digital transformation initiatives across regulatory, import, and inventory systems.
+        highlights:
+          - Developed a centralized web application for managing remote work and flexible schedules, replacing fragmented Excel tracking and providing real-time visibility into employee work arrangements across departments.
+          - Automated SAP data extraction and database replication, reducing processing time from 90 minutes to 15 minutes.
+          - Developed a responsive inventory system for infusion pumps, doubling annual inventory capacity and improving traceability.
+          - Led the migration from JDK 11 to OpenJDK (Azul Zulu), ensuring security compliance and eliminating licensing costs with zero downtime.
+
+      - company: 'B. Braun Medical Perú'
+        position: Biomedical Technician / Independent Software Developer
+        start_date: 2023-05
+        end_date: 2025-07
+        location: Lima, Peru
+        summary: Performed biomedical equipment maintenance while independently designing software solutions to optimize operational workflows.
+        highlights:
+          - Developed a desktop application that automated maintenance reports, reducing processing time by 70%.
+          - Increased equipment traceability by 90% through a real-time web-based technician activity tracking system.
+          - Digitized spare-parts requests, eliminating paper forms and accelerating approval cycles.
+          - Independently delivered three full-stack applications to automate key biomedical maintenance processes.
+
+      - company: Fourid S.A.C.
+        position: Project Engineer
+        start_date: 2022-01
+        end_date: 2022-08
+        location: Lima, Peru
+        highlights:
+          - Built an internal document-sharing system for multi-office collaboration.
+          - Created a mobile app to interface with a robotics platform developed by the engineering team.
+
+    education:
+      - institution: DataCamp
+        area: Data Science
+        start_date: 2024-10
+        end_date: 2024-12
+        summary: Completed comprehensive coursework in data analysis, statistics, and machine learning using Python.
+      
+      - institution: Alura Latam - Oracle Next Education
+        area: Front-End Development
+        start_date: 2023-04
+        end_date: 2023-09
+        summary: Intensive program covering HTML, CSS, JavaScript, and React.js for building responsive web applications.
+
+      - institution: National University of Callao – Language Center
+        area: English Language Studies
+        start_date: 2021-01
+        end_date: 2022-09
+        summary: Intermediate English certification from a comprehensive academic program.
+
+      - institution: National University of Callao
+        area: Electronic Engineering
+        degree: BS
+        start_date: 2017-03
+        end_date: 2021-12
+        location: Lima, Peru
+        highlights:
+          - Graduated with Highest Honors, ranked in the top 10% of the class.
+          - Recipient of the Peruvian National "Beca Permanencia" merit scholarship.
+          - Elected Student Representative to the Faculty Council, contributing to academic governance and curriculum planning.
+
+      
+
+    projects:
+      - name: pysap
+        link: https://github.com/SantosRojas/pysap
+        start_date: 2026-01
+        summary: Python project for automating SAP workflows.
+        highlights:
+          - Automates repetitive SAP tasks to improve speed and accuracy.
+
+      - name: iptv-rg
+        link: https://github.com/SantosRojas/iptv-rg
+        start_date: 2025-12
+        summary: Web application for streaming free open IPTV channels.
+        highlights:
+          - Streams thousands of open TV channels using the iptv-org public database.
+
+      - name: text-extractor
+        link: https://github.com/SantosRojas/text-extractor
+        start_date: 2023-05
+        end_date: 2023-09
+        summary: Open-source OCR tool for extracting text from screenshots on Linux (GNOME).
+        highlights:
+          - Provides a PowerToys-like OCR experience for Linux users.
+
+      - name: Llamadas
+        link: https://github.com/SantosRojas/LLamadas
+        start_date: 2023-03
+        end_date: 2023-04
+        summary: Android app designed for users with limited literacy.
+        highlights:
+          - Enables calling contacts by tapping their photo.
+          - Helped a non-literate user independently make phone calls.
+
+    skills:
+      - label: Programming Languages
+        details: Python, TypeScript, JavaScript, SQL, Kotlin, PHP, C, C#, C++, Rust, HTML, CSS, Bash
+
+      - label: Frontend Frameworks & UI Libraries
+        details: React.js, Next.js, Astro, Blade, Material UI, Tailwind CSS, Flet, Tkinter
+
+      - label: Data Science & Machine Learning
+        details: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch
+
+      - label: Backend Frameworks & Libraries
+        details: FastAPI, Express.js, Laravel, SQLAlchemy, SQLModel, Zod, MySQL2, PyODBC, PyWin32
+
+      - label: Mobile Development
+        details: Android (Kotlin), Jetpack Compose, React Native
+
+      - label: Infrastructure & DevOps
+        details: Docker, Podman
+
+      - label: Databases
+        details: MySQL, PostgreSQL, SQLite, Microsoft SQL Server
+
+      - label: Developer Tools
+        details: Git, Linux, Postman
+
+    
+    certifications:
+      - name: FastAPI – Build Efficient APIs with Python
+        date: 2025-12
+        location: Udemy
+        summary: Design and development of high-performance REST APIs using FastAPI and Python.
+
+      - name: Foundational C# with Microsoft
+        date: 2025-05
+        location: freeCodeCamp
+        summary: Core C# programming, .NET fundamentals, and object-oriented development.
+
+      - name: Data Scientist Associate
+        date: 2024-12
+        location: DataCamp
+        summary: Data analysis, Python, statistics, and machine learning foundations.
+
+      - name: Cybersecurity Awareness Professional Certification (CAPC)
+        date: 2024-11
+        location: CertiProf
+        summary: Cybersecurity principles, risk awareness, and best practices.
+
+      - name: Python Essentials
+        date: 2024-08
+        location: Cisco
+        summary: Core Python programming, data structures, and scripting.
+
+      - name: Microsoft Excel Specialist
+        date: 2023-03
+        location: 'Camara de Comercio Exterior'
+        summary: Advanced Excel functions, data analysis, and reporting.
+
+      - name: Rust Programming Language – Full Course
+        date: 2022-12
+        location: Udemy
+        summary: Systems programming, memory safety, and concurrency with Rust.
+
+      - name: Linux Server Administration
+        date: 2021-11
+        location: College of Engineers of Peru – Callao
+        summary: Installation, configuration, and management of Linux servers.
+
+      - name: Artificial Intelligence and Deep Learning with Python
+        date: 2021-04
+        location: Udemy
+        summary: Neural networks, deep learning, and AI model implementation in Python.
+    
+
+design:
+  theme: classic
+  # page:
+  #   size: us-letter
+  #   top_margin: 0.7in
+  #   bottom_margin: 0.7in
+  #   left_margin: 0.7in
+  #   right_margin: 0.7in
+  #   show_footer: true
+  #   show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Source Sans 3
+  #     name: Source Sans 3
+  #     headline: Source Sans 3
+  #     connections: Source Sans 3
+  #     section_titles: Source Sans 3
+  #   font_size:
+  #     body: 10pt
+  #     name: 30pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: true
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  # links:
+  #   underline: false
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 1.2em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in:
+  #     - experience
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+  #     space_between_items: 0cm
+  #     space_between_bullet_and_text: 0.5em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, AREA
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column: '**DEGREE**'
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **COMPANY**, POSITION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: '2026-01-01'
+  render_command:
+    design:
+    locale:
+    typst_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.md
+    html_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.html
+    png_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
